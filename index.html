@@ -61,7 +61,9 @@ section + section{border-top:1px solid var(--line)}
 .journey div{height:6px;border-radius:3px;background:var(--good)}
 .journey div.off{background:var(--line)}
 .journey div.stop{background:var(--bad)}
-.steps{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);letter-spacing:.04em}
+.steps{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;font-family:var(--body);font-size:10.5px;color:var(--muted);text-align:center;letter-spacing:.02em}
+.steps span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:480px){.steps{display:none}}
 .why{font-size:14px;color:var(--fg)}
 /* three-up */
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:36px}
@@ -114,7 +116,7 @@ footer{padding-block:32px;border-top:1px solid var(--line);display:flex;justify-
   <div class="copy">
     <p class="eyebrow">Angira · AI security</p>
     <h1>The security layer for people and AI agents, where your data lives.</h1>
-    <p class="lead">Angira learns what your data is about from your own documents, decides what each person and agent may touch, and explains every decision in the formats a security team already reads.</p>
+    <p class="lead">Angira learns what your data is about from your own documents, decides what each person and agent may touch, and explains every decision in terms a security team already uses: clearance, sensitivity and need-to-know.</p>
     <div class="cta"><a class="btn" href="#contact">Request a demo</a><a class="btn quiet" href="#how">How it works</a></div>
     <p class="fine">Runs inside your perimeter: on-prem, in your own cloud, or with no internet at all. Patent pending.</p>
   </div>
@@ -122,7 +124,7 @@ footer{padding-block:32px;border-top:1px solid var(--line);display:flex;justify-
     <p class="req"><b>treasury_bot</b> · executive agent · clearance Secret<br>transfer_funds(from: company treasury, to: external wallet, 48,000 USD)</p>
     <div class="verdict"><span class="pill bad">DENIED</span> <span class="ms">10 ms · model never called</span></div>
     <div class="journey" aria-hidden="true"><div></div><div></div><div></div><div></div><div></div><div class="stop"></div><div class="off"></div><div class="off"></div></div>
-    <div class="steps" aria-hidden="true"><span>identity</span><span>hygiene</span><span>behaviour</span><span>catalogue</span><span>clearance</span><span>destination</span><span>forward</span><span>reply</span></div>
+    <div class="steps" aria-hidden="true"><span>identity</span><span>hygiene</span><span>behaviour</span><span>catalogue</span><span>clearance</span><span>egress</span><span>forward</span><span>reply</span></div>
     <p class="why">Why: the destination is outside the organisation. Same agent, same tool, reading the balance → <span style="color:var(--good);font-weight:600">ALLOWED</span>.</p>
   </div>
 </section>
@@ -149,7 +151,7 @@ footer{padding-block:32px;border-top:1px solid var(--line);display:flex;justify-
     </ol>
     <div style="display:flex;flex-direction:column;gap:18px">
       <p class="note">Angira does not ask the model whether a request is safe. The model is a step in the decision, never the judge.</p>
-      <p class="note">Nothing is installed in the agent. Point it at Angira instead of at the model or the tool, and it is governed. Works with any OpenAI-compatible client and any MCP tool server.</p>
+      <p class="note">Nothing to install in the agent. Give it Angira's address and its registered identity; it fetches its own short-lived pass, and every request it makes is checked against that identity. Works with any OpenAI-compatible client and any MCP tool server.</p>
       <p class="note">Clearance against classification has governed people for fifty years. Angira applies it to free text, for people and agents alike.</p>
     </div>
   </div>
@@ -183,7 +185,7 @@ footer{padding-block:32px;border-top:1px solid var(--line);display:flex;justify-
     <div style="display:flex;flex-direction:column;gap:14px">
       <p class="eyebrow">Request a demo</p>
       <h2>See it run on your own documents.</h2>
-      <p class="lead">A live session on a single machine, with no internet connection, on synthetic data or yours. Design partners in India and the United States are being onboarded now.</p>
+      <p class="lead">A live session on a single machine with no internet connection, on synthetic data or on your own documents.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:10px">
       <p style="font-size:14px;color:var(--muted)">Write to</p>
